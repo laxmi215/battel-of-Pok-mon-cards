@@ -1,10 +1,8 @@
+took help from Copiolt and changes according to my perfences not much.
 # Pokémon Battle Arena ⚔️
 
 A modern, visually appealing Flutter web application that uses the PokéAPI to create exciting Pokémon battles. Two random Pokémon face off, comparing their HP stats to determine the winner!
 
-![Flutter](https://img.shields.io/badge/Flutter-3.35.5-blue.svg)
-![Dart](https://img.shields.io/badge/Dart-3.6.0-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 ## ✨ Features
 
@@ -653,5 +651,6 @@ This project is open source and available under the MIT License.
 
 _Note: This is a fan project and is not affiliated with or endorsed by Nintendo, Creatures Inc., or GAME FREAK inc._
 `````
-#   b a t t e l - o f - P o k - m o n - c a r d s  
+#   b a t t e l - o f - P o k - m o n - c a r d s 
+ 
  
